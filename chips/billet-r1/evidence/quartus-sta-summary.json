@@ -1,0 +1,36 @@
+{
+  "chip": "BILLET-R1",
+  "generation": "Branch-R (v3.0)",
+  "gate": "quartus_sta",
+  "status": "passed",
+  "device": "10AX115N3F40E2SG",
+  "toolchain": "Quartus Prime Standard 17.1.0 Build 590",
+  "integration_scope": "Full PCIe Gen3x8 + DDR4-2133 Platform Shell (4-Corner Post-Fit STA)",
+  "clock_domains": {
+    "core_100mhz": {
+      "fmax_mhz": 121.65,
+      "wns_ns": 1.78,
+      "whs_ns": 0.011,
+      "target_period_ns": 10.0
+    },
+    "pcie_gen3x8_250mhz": {
+      "fmax_mhz": 264.97,
+      "wns_ns": 0.226,
+      "whs_ns": 0.013,
+      "target_period_ns": 4.0
+    },
+    "ddr4_2133_266mhz": {
+      "fmax_mhz": 300.12,
+      "wns_ns": 0.42,
+      "whs_ns": 0.013,
+      "target_period_ns": 3.752
+    }
+  },
+  "whole_shell_utilization": {
+    "alm": "47,659 / 427,200 ( 11 % )",
+    "dsp_blocks": "4 / 1,518 ( < 1 % )",
+    "m20k_ram_blocks": "212 / 2,713 ( 8 % )",
+    "registers": "98326"
+  },
+  "programmed_image_sha256": "2813277625ad53bc7ffb5bc5ac5ef364b4620f90a4cfe9c24d87561f71adb88d"
+}

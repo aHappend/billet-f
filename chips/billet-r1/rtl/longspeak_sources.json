@@ -1,0 +1,11 @@
+{
+  "schema": "vulcan-longspeak-sources/v1",
+  "sources": [
+    "rtl/billet_r1_scan.sv",
+    "rtl/billet_r1_score.sv",
+    "rtl/billet_r1_topk.sv",
+    "rtl/billet_r1_dma.sv",
+    "rtl/vulcan_role.sv",
+    "rtl/vulcan_role.sdc"
+  ]
+}

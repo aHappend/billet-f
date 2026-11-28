@@ -27,10 +27,10 @@
     }
   },
   "whole_shell_utilization": {
-    "alm": "42,833 / 427,200 ( 10 % )",
+    "alm": "42,341 / 427,200 ( 10 % )",
     "dsp_blocks": "2 / 1,518 ( < 1 % )",
-    "m20k_ram_blocks": "174 / 2,713 ( 6 % )",
-    "registers": "92349"
+    "m20k_ram_blocks": "203 / 2,713 ( 7 % )",
+    "registers": "91258"
   },
   "programmed_image_sha256": "5dc06b43142098e2bf59e770d509fc3802b4b3aad8ebc8ba62aeb2180a18fe1b"
 }

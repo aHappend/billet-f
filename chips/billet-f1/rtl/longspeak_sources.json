@@ -1,0 +1,13 @@
+{
+  "schema": "vulcan-longspeak-sources/v1",
+  "sources": [
+    "rtl/billet_f1_coeff_bank.sv",
+    "rtl/billet_f1_mac.sv",
+    "rtl/billet_f1_round_sat.sv",
+    "rtl/billet_f1_top.sv",
+    "rtl/billet_f1_ddr_bridge.sv",
+    "rtl/billet_f1_dma_stream.sv",
+    "rtl/vulcan_role.sv",
+    "rtl/vulcan_role.sdc"
+  ]
+}

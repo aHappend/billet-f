@@ -16,12 +16,12 @@ This directory contains the **Vulcan 3.0 full-shell silicon release** of `BILLET
 | **Platform Integration Scope** | Full PCIe Gen3x8 + DDR4-2133 Platform Shell (All 95 Active Clocks Closed) |
 | **Core Clock STA (`100 MHz` Target)** | **`116.85 MHz`** (`WNS +1.442 ns`, `WHS +0.012 ns`) |
 | **PCIe / DDR4 Clock Closure** | PCIe `coreclkout`: **`263.16 MHz`** · DDR4 `usr_clk`: **`298.78 MHz`** |
-| **Whole-Shell Resource Utilization** | `42,833 / 427,200 ( 10 % ) ALMs` · `2 / 1,518 ( < 1 % ) DSPs` · `174 / 2,713 ( 6 % ) M20K` |
-| **Physical Board HIL (`PCIe Gen3x8 + DDR4`)** | **PASSED** (`rpd_sha256: 5dc06b43142098e2…`) |
+| **Whole-Shell Resource Utilization** | `42,341 / 427,200 ( 10 % ) ALMs` · `2 / 1,518 ( < 1 % ) DSPs` · `203 / 2,713 ( 7 % ) M20K` |
+| **Physical Board HIL (`PCIe Gen3x8 + DDR4`)** | **PASSED** (`rpd_sha256: 5dc06b43142098e2…`, `3` deterministic runs) |
 
 ## Directory Contents
 
 - [`REPORT.pdf`](REPORT.pdf) — Complete engineering report (architecture, RTL design, verification matrix, 4-corner STA, physical HIL, and matched CPU/GPU benchmarks)
-- [`rtl/`](rtl/) — Synthesizable SystemVerilog RTL and timing constraints (`8` files: `billet_f1_coeff_bank.sv`, `billet_f1_ddr_bridge.sv`, `billet_f1_dma_stream.sv`, `billet_f1_mac.sv`, `billet_f1_round_sat.sv`, `billet_f1_top.sv`, `vulcan_role.sdc`, `vulcan_role.sv`)
-- [`tests/`](tests/) — Verification testbenches, reference models, and matched CPU/GPU benchmark harnesses (`11` files)
+- [`rtl/`](rtl/) — Synthesizable SystemVerilog RTL and timing constraints (`9` files)
+- [`tests/`](tests/) — Verification testbenches, reference models, and matched CPU/GPU/HIL harnesses (`16` files)
 - [`evidence/`](evidence/) — Public post-fit STA ([`quartus-sta-summary.json`](evidence/quartus-sta-summary.json)) and physical board HIL ([`board-hil-summary.json`](evidence/board-hil-summary.json)) receipts
